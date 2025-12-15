@@ -1,1 +1,8 @@
 @import "tailwindcss";
+
+@theme{
+    --font-roboto:"Roboto", sans-serif;
+}
+@theme{
+    --font-playwrite:"Playwrite NO", cursive;
+}
